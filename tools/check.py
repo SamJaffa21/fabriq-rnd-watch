@@ -111,6 +111,49 @@ def parse_feed(body):
     return items
 
 
+TITLE_KEYS = ("title", "shortTitle", "name", "label")
+ID_KEYS = ("url", "link", "href", "id", "reference")
+DATE_KEYS = ("date", "publishedDate", "publicationDate", "modifiedDate",
+             "lastModified", "startDate", "endDate", "feedbackEndDate")
+
+
+def parse_json(body, page):
+    """Pull items out of an API reply: any object with a title and an id or link."""
+    items = {}
+
+    def walk(o):
+        if isinstance(o, dict):
+            title = next((o[k] for k in TITLE_KEYS if isinstance(o.get(k), str)), None)
+            key = next((o[k] for k in ID_KEYS if isinstance(o.get(k), (str, int))), None)
+            if title and key is not None:
+                if str(key).startswith("http"):
+                    link = str(key)
+                elif "better-regulation/brpapi" in page and isinstance(o.get("id"), (int, float)):
+                    link = ("https://ec.europa.eu/info/law/better-regulation/"
+                            f"have-your-say/initiatives/{int(o['id'])}_en")
+                else:
+                    link = f"{page}#item={key}"
+                # A stage change (for example a consultation opening) makes a
+                # new link, so it is reported as new.
+                status = next((o[k] for k in ("currentStatuses", "status", "stage")
+                               if o.get(k)), None)
+                if status is not None:
+                    tag = hashlib.sha256(json.dumps(status, sort_keys=True)
+                                         .encode()).hexdigest()[:10]
+                    link = f"{link}#status={tag}"
+                dates = [f"{k}={o[k]}" for k in DATE_KEYS if isinstance(o.get(k), str)]
+                items[link] = (" ".join(title.split()) +
+                               (f" [{', '.join(dates)}]" if dates else ""))[:300]
+            for v in o.values():
+                walk(v)
+        elif isinstance(o, list):
+            for v in o:
+                walk(v)
+
+    walk(json.loads(body))
+    return items
+
+
 def page_lines(text):
     lines = []
     for ln in html.unescape("".join(text)).splitlines():
@@ -152,7 +195,9 @@ def main():
             report["sources"].append(entry)
             continue
         try:
-            if s["method"] == "feed":
+            if s["method"] == "json" or "json" in (ctype or ""):
+                links, lines = parse_json(body, s["url"]), []
+            elif s["method"] == "feed":
                 links, lines = parse_feed(body), []
             else:
                 p = LinkText(s["url"])

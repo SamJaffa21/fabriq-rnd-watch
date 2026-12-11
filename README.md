@@ -31,3 +31,11 @@ Explainers that point to a new official document are followed back to that docum
 ## What counts as a failure
 
 A source that cannot be read is a failure, not a quiet day. The task DMs Sam a one-line coverage warning when any source fails, so a gap never looks like "nothing new".
+
+## Known gaps
+
+| Source | Why it is not watched daily | Covered instead by |
+|---|---|---|
+| ECHA (Candidate List, restriction intentions, news) | Its firewall blocks automated readers (403). No workaround is used. | Have Your Say "REACH" search and the Official Journal feed for Annex XVII changes. The Saturday R&D watch scan checks ECHA by its own route. |
+| EUR-Lex search pages | Return a bot check (HTTP 202) to automated readers. | The Official Journal L feed, which lists every new act. |
+| Commission ESPR page | The address moved (404). | Have Your Say "ecodesign" search, which shows each ESPR act as it moves through its stages. |
