@@ -1,0 +1,27 @@
+# R&D watch daily check - sources. Tab-separated: id, area, name, method (page|feed), url.
+# Add a row to watch a new source. Run tools/check.py with --baseline after adding rows, so old items are not alerted.
+id	area	name	method	url
+jrc-groups	EU law and drafts	JRC Product Bureau - product groups (new ESPR groups appear here)	page	https://susproc.jrc.ec.europa.eu/product-bureau/product-groups
+jrc-textiles-home	EU law and drafts	JRC textiles preparatory study - home	page	https://susproc.jrc.ec.europa.eu/product-bureau/product-groups/467/home
+jrc-textiles-docs	EU law and drafts	JRC textiles preparatory study - documents	page	https://susproc.jrc.ec.europa.eu/product-bureau/product-groups/467/documents
+jrc-textiles-plan	EU law and drafts	JRC textiles preparatory study - project plan	page	https://susproc.jrc.ec.europa.eu/product-bureau/product-groups/467/project-plan
+ec-espr	EU law and drafts	Commission - ESPR page (working plan, delegated acts)	page	https://commission.europa.eu/energy-climate-change-environment/standards-tools-and-labels/products-labelling-rules-and-requirements/ecodesign-sustainable-products-regulation_en
+ec-textiles	EU law and drafts	Commission - textiles strategy page	page	https://environment.ec.europa.eu/strategy/textiles-strategy_en
+ec-env-news	EU law and drafts	Commission - environment news	page	https://environment.ec.europa.eu/news_en
+hys-textile	EU law and drafts	Have Your Say - initiatives matching textile	page	https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?text=textile&language=EN&page=0&size=20
+hys-ecodesign	EU law and drafts	Have Your Say - initiatives matching ecodesign	page	https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?text=ecodesign&language=EN&page=0&size=20
+eurlex-textile	EU law and drafts	EUR-Lex - newest documents matching textile	page	https://eur-lex.europa.eu/search.html?scope=EURLEX&text=textile&lang=en&type=quick&qid=1&sortOne=DD&sortOneOrder=desc
+eurlex-espr	EU law and drafts	EUR-Lex - newest documents citing ESPR 2024/1781	page	https://eur-lex.europa.eu/search.html?scope=EURLEX&text=%222024%2F1781%22&lang=en&type=quick&qid=2&sortOne=DD&sortOneOrder=desc
+eurlex-reach	EU law and drafts	EUR-Lex - newest documents citing REACH 1907/2006	page	https://eur-lex.europa.eu/search.html?scope=EURLEX&text=%221907%2F2006%22&lang=en&type=quick&qid=3&sortOne=DD&sortOneOrder=desc
+eurlex-claims	EU law and drafts	EUR-Lex - newest documents citing EmpCo 2024/825	page	https://eur-lex.europa.eu/search.html?scope=EURLEX&text=%222024%2F825%22&lang=en&type=quick&qid=4&sortOne=DD&sortOneOrder=desc
+echa-candidate	Chemicals	ECHA - Candidate List (SVHC)	page	https://echa.europa.eu/candidate-list-table
+echa-roi	Chemicals	ECHA - registry of restriction intentions	page	https://echa.europa.eu/registry-of-restriction-intentions
+echa-news	Chemicals	ECHA - news	page	https://echa.europa.eu/news-and-events/news-alerts/all-news
+cen-news	Standards	CEN-CENELEC - news	page	https://www.cencenelec.eu/news-events/news/
+gov-textiles	UK	GOV.UK - newest pages matching textiles	feed	https://www.gov.uk/search/all.atom?keywords=textiles&order=updated-newest
+gov-epr	UK	GOV.UK - newest pages matching extended producer responsibility	feed	https://www.gov.uk/search/all.atom?keywords=%22extended+producer+responsibility%22&order=updated-newest
+gov-ukreach	UK	GOV.UK - newest pages matching UK REACH	feed	https://www.gov.uk/search/all.atom?keywords=%22UK+REACH%22&order=updated-newest
+gov-safety	UK	GOV.UK - newest pages matching product safety	feed	https://www.gov.uk/search/all.atom?keywords=%22product+safety%22&order=updated-newest
+gov-claims	UK	GOV.UK - newest pages matching green claims	feed	https://www.gov.uk/search/all.atom?keywords=%22green+claims%22&order=updated-newest
+hse-reach	UK	HSE - UK REACH news	page	https://www.hse.gov.uk/reach/news.htm
+leg-uksi	UK	legislation.gov.uk - new UK statutory instruments	feed	https://www.legislation.gov.uk/new/uksi/data.feed
