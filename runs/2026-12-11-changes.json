@@ -1,0 +1,178 @@
+{
+ "date": "2026-12-11",
+ "baseline": false,
+ "sources": [
+  {
+   "id": "jrc-groups",
+   "name": "JRC Product Bureau - product groups (new ESPR groups appear here)",
+   "url": "https://susproc.jrc.ec.europa.eu/product-bureau/product-groups",
+   "status": "baseline saved",
+   "links": 89,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "jrc-textiles-home",
+   "name": "JRC textiles preparatory study - home",
+   "url": "https://susproc.jrc.ec.europa.eu/product-bureau/product-groups/467/home",
+   "status": "baseline saved",
+   "links": 49,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "jrc-textiles-docs",
+   "name": "JRC textiles preparatory study - documents",
+   "url": "https://susproc.jrc.ec.europa.eu/product-bureau/product-groups/467/documents",
+   "status": "baseline saved",
+   "links": 108,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "jrc-textiles-plan",
+   "name": "JRC textiles preparatory study - project plan",
+   "url": "https://susproc.jrc.ec.europa.eu/product-bureau/product-groups/467/project-plan",
+   "status": "baseline saved",
+   "links": 49,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "ec-textiles",
+   "name": "Commission - textiles strategy page",
+   "url": "https://environment.ec.europa.eu/strategy/textiles-strategy_en",
+   "status": "baseline saved",
+   "links": 95,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "ec-env-news",
+   "name": "Commission - environment news",
+   "url": "https://environment.ec.europa.eu/news_en",
+   "status": "baseline saved",
+   "links": 65,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "hys-textile",
+   "name": "Have Your Say - initiatives matching textile (stage changes included)",
+   "url": "https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?text=textile&language=EN&page=0&size=100",
+   "status": "baseline saved",
+   "links": 9,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "hys-ecodesign",
+   "name": "Have Your Say - initiatives matching ecodesign (stage changes included)",
+   "url": "https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?text=ecodesign&language=EN&page=0&size=100",
+   "status": "baseline saved",
+   "links": 83,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "hys-reach",
+   "name": "Have Your Say - initiatives matching REACH (restrictions, Annex XVII)",
+   "url": "https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?text=REACH&language=EN&page=0&size=100",
+   "status": "baseline saved",
+   "links": 58,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "hys-claims",
+   "name": "Have Your Say - initiatives matching green claims",
+   "url": "https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?text=claims&language=EN&page=0&size=100",
+   "status": "baseline saved",
+   "links": 16,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "oj-l",
+   "name": "EUR-Lex - Official Journal L series, newest acts (all topics; triage filters)",
+   "url": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=222",
+   "status": "baseline saved",
+   "links": 100,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "hse-reach",
+   "name": "HSE - UK REACH hub page (text changes)",
+   "url": "https://www.hse.gov.uk/reach/",
+   "status": "baseline saved",
+   "links": 50,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "cen-news",
+   "name": "CEN-CENELEC - news",
+   "url": "https://www.cencenelec.eu/news-events/news/",
+   "status": "baseline saved",
+   "links": 56,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "gov-textiles",
+   "name": "GOV.UK - newest pages matching textiles",
+   "url": "https://www.gov.uk/search/all.atom?keywords=textiles&order=updated-newest",
+   "status": "baseline saved",
+   "links": 10,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "gov-epr",
+   "name": "GOV.UK - newest pages matching extended producer responsibility",
+   "url": "https://www.gov.uk/search/all.atom?keywords=%22extended+producer+responsibility%22&order=updated-newest",
+   "status": "baseline saved",
+   "links": 10,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "gov-ukreach",
+   "name": "GOV.UK - newest pages matching UK REACH",
+   "url": "https://www.gov.uk/search/all.atom?keywords=%22UK+REACH%22&order=updated-newest",
+   "status": "baseline saved",
+   "links": 10,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "gov-safety",
+   "name": "GOV.UK - newest pages matching product safety",
+   "url": "https://www.gov.uk/search/all.atom?keywords=%22product+safety%22&order=updated-newest",
+   "status": "baseline saved",
+   "links": 10,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "gov-claims",
+   "name": "GOV.UK - newest pages matching green claims",
+   "url": "https://www.gov.uk/search/all.atom?keywords=%22green+claims%22&order=updated-newest",
+   "status": "baseline saved",
+   "links": 10,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "leg-uksi",
+   "name": "legislation.gov.uk - new UK statutory instruments",
+   "url": "https://www.legislation.gov.uk/new/uksi/data.feed",
+   "status": "baseline saved",
+   "links": 20,
+   "new_links": 0,
+   "new_lines": 0
+  }
+ ],
+ "changes": []
+}
