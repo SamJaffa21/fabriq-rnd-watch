@@ -1,6 +1,6 @@
 {
-"checked": "2026-12-11",
-"hash": "4b156baa1066ff77c111905a6bf8ada3a85b489af607d2a002881c93d9c1ebf5",
+"checked": "2026-12-14",
+"hash": "161cb648014118619f337682fee940b21842daf9cf2fd0851c6864360b45339b",
 "lines": [
 "Product groups | Product Bureau",
 "Skip to main content",
@@ -87,8 +87,11 @@
 "https://ec.europa.eu/info/languages-our-websites_en": "Language Policy",
 "https://ec.europa.eu/info/privacy-policy_en": "Privacy policy",
 "https://ec.europa.eu/info/resources-partners_en": "Resources for partners",
+"https://susproc.jrc.ec.europa.eu/about": "About us",
+"https://susproc.jrc.ec.europa.eu/accessibility": "Accessibility",
 "https://susproc.jrc.ec.europa.eu/bg/product-groups": "български",
 "https://susproc.jrc.ec.europa.eu/component-library/example": "Menu",
+"https://susproc.jrc.ec.europa.eu/contact/feedback": "Contact us",
 "https://susproc.jrc.ec.europa.eu/cs/product-groups": "čeština",
 "https://susproc.jrc.ec.europa.eu/da/product-groups": "dansk",
 "https://susproc.jrc.ec.europa.eu/de/product-groups": "Deutsch",

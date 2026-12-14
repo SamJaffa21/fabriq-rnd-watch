@@ -1,0 +1,386 @@
+{
+ "date": "2026-12-14",
+ "baseline": false,
+ "sources": [
+  {
+   "id": "jrc-groups",
+   "name": "JRC Product Bureau - product groups (new ESPR groups appear here)",
+   "url": "https://susproc.jrc.ec.europa.eu/product-bureau/product-groups",
+   "status": "read",
+   "links": 91,
+   "new_links": 3,
+   "new_lines": 0
+  },
+  {
+   "id": "jrc-textiles-home",
+   "name": "JRC textiles preparatory study - home",
+   "url": "https://susproc.jrc.ec.europa.eu/product-bureau/product-groups/467/home",
+   "status": "read",
+   "links": 51,
+   "new_links": 3,
+   "new_lines": 0
+  },
+  {
+   "id": "jrc-textiles-docs",
+   "name": "JRC textiles preparatory study - documents",
+   "url": "https://susproc.jrc.ec.europa.eu/product-bureau/product-groups/467/documents",
+   "status": "read",
+   "links": 110,
+   "new_links": 3,
+   "new_lines": 0
+  },
+  {
+   "id": "jrc-textiles-plan",
+   "name": "JRC textiles preparatory study - project plan",
+   "url": "https://susproc.jrc.ec.europa.eu/product-bureau/product-groups/467/project-plan",
+   "status": "read",
+   "links": 51,
+   "new_links": 3,
+   "new_lines": 0
+  },
+  {
+   "id": "ec-textiles",
+   "name": "Commission - textiles strategy page",
+   "url": "https://environment.ec.europa.eu/strategy/textiles-strategy_en",
+   "status": "read",
+   "links": 95,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "ec-env-news",
+   "name": "Commission - environment news",
+   "url": "https://environment.ec.europa.eu/news_en",
+   "status": "read",
+   "links": 65,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "hys-textile",
+   "name": "Have Your Say - initiatives matching textile (stage changes included)",
+   "url": "https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?text=textile&language=EN&page=0&size=100",
+   "status": "read",
+   "links": 9,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "hys-ecodesign",
+   "name": "Have Your Say - initiatives matching ecodesign (stage changes included)",
+   "url": "https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?text=ecodesign&language=EN&page=0&size=100",
+   "status": "read",
+   "links": 83,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "hys-reach",
+   "name": "Have Your Say - initiatives matching REACH (restrictions, Annex XVII)",
+   "url": "https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?text=REACH&language=EN&page=0&size=100",
+   "status": "read",
+   "links": 58,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "hys-claims",
+   "name": "Have Your Say - initiatives matching green claims",
+   "url": "https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?text=claims&language=EN&page=0&size=100",
+   "status": "read",
+   "links": 16,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "oj-l",
+   "name": "EUR-Lex - Official Journal L series, newest acts (all topics; triage filters)",
+   "url": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=222",
+   "status": "read",
+   "links": 100,
+   "new_links": 22,
+   "new_lines": 0
+  },
+  {
+   "id": "hse-reach",
+   "name": "HSE - UK REACH hub page (text changes)",
+   "url": "https://www.hse.gov.uk/reach/",
+   "status": "read",
+   "links": 50,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "cen-news",
+   "name": "CEN-CENELEC - news",
+   "url": "https://www.cencenelec.eu/news-events/news/",
+   "status": "read",
+   "links": 56,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "gov-textiles",
+   "name": "GOV.UK - newest pages matching textiles",
+   "url": "https://www.gov.uk/search/all.atom?keywords=textiles&order=updated-newest",
+   "status": "read",
+   "links": 10,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "gov-epr",
+   "name": "GOV.UK - newest pages matching extended producer responsibility",
+   "url": "https://www.gov.uk/search/all.atom?keywords=%22extended+producer+responsibility%22&order=updated-newest",
+   "status": "read",
+   "links": 10,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "gov-ukreach",
+   "name": "GOV.UK - newest pages matching UK REACH",
+   "url": "https://www.gov.uk/search/all.atom?keywords=%22UK+REACH%22&order=updated-newest",
+   "status": "read",
+   "links": 10,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "gov-safety",
+   "name": "GOV.UK - newest pages matching product safety",
+   "url": "https://www.gov.uk/search/all.atom?keywords=%22product+safety%22&order=updated-newest",
+   "status": "read",
+   "links": 10,
+   "new_links": 1,
+   "new_lines": 0
+  },
+  {
+   "id": "gov-claims",
+   "name": "GOV.UK - newest pages matching green claims",
+   "url": "https://www.gov.uk/search/all.atom?keywords=%22green+claims%22&order=updated-newest",
+   "status": "read",
+   "links": 10,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "leg-uksi",
+   "name": "legislation.gov.uk - new UK statutory instruments",
+   "url": "https://www.legislation.gov.uk/new/uksi/data.feed",
+   "status": "read",
+   "links": 20,
+   "new_links": 1,
+   "new_lines": 0
+  }
+ ],
+ "changes": [
+  {
+   "source_id": "jrc-groups",
+   "source": "JRC Product Bureau - product groups (new ESPR groups appear here)",
+   "area": "EU law and drafts",
+   "page": "https://susproc.jrc.ec.europa.eu/product-bureau/product-groups",
+   "new_links": [
+    {
+     "url": "https://susproc.jrc.ec.europa.eu/contact/feedback",
+     "title": "Contact us"
+    },
+    {
+     "url": "https://susproc.jrc.ec.europa.eu/about",
+     "title": "About us"
+    },
+    {
+     "url": "https://susproc.jrc.ec.europa.eu/accessibility",
+     "title": "Accessibility"
+    }
+   ],
+   "new_text": []
+  },
+  {
+   "source_id": "jrc-textiles-home",
+   "source": "JRC textiles preparatory study - home",
+   "area": "EU law and drafts",
+   "page": "https://susproc.jrc.ec.europa.eu/product-bureau/product-groups/467/home",
+   "new_links": [
+    {
+     "url": "https://susproc.jrc.ec.europa.eu/contact/feedback",
+     "title": "Contact us"
+    },
+    {
+     "url": "https://susproc.jrc.ec.europa.eu/about",
+     "title": "About us"
+    },
+    {
+     "url": "https://susproc.jrc.ec.europa.eu/accessibility",
+     "title": "Accessibility"
+    }
+   ],
+   "new_text": []
+  },
+  {
+   "source_id": "jrc-textiles-docs",
+   "source": "JRC textiles preparatory study - documents",
+   "area": "EU law and drafts",
+   "page": "https://susproc.jrc.ec.europa.eu/product-bureau/product-groups/467/documents",
+   "new_links": [
+    {
+     "url": "https://susproc.jrc.ec.europa.eu/contact/feedback",
+     "title": "Contact us"
+    },
+    {
+     "url": "https://susproc.jrc.ec.europa.eu/about",
+     "title": "About us"
+    },
+    {
+     "url": "https://susproc.jrc.ec.europa.eu/accessibility",
+     "title": "Accessibility"
+    }
+   ],
+   "new_text": []
+  },
+  {
+   "source_id": "jrc-textiles-plan",
+   "source": "JRC textiles preparatory study - project plan",
+   "area": "EU law and drafts",
+   "page": "https://susproc.jrc.ec.europa.eu/product-bureau/product-groups/467/project-plan",
+   "new_links": [
+    {
+     "url": "https://susproc.jrc.ec.europa.eu/contact/feedback",
+     "title": "Contact us"
+    },
+    {
+     "url": "https://susproc.jrc.ec.europa.eu/about",
+     "title": "About us"
+    },
+    {
+     "url": "https://susproc.jrc.ec.europa.eu/accessibility",
+     "title": "Accessibility"
+    }
+   ],
+   "new_text": []
+  },
+  {
+   "source_id": "oj-l",
+   "source": "EUR-Lex - Official Journal L series, newest acts (all topics; triage filters)",
+   "area": "EU law and drafts",
+   "page": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=222",
+   "new_links": [
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202691046",
+     "title": "OJ:L_202691046: Berichtigung der Delegierten Verordnung (EU) 2026/557 der Kommission vom 16. März 2026 zur Ergänzung der Verordnung (EU) 2024/3110 des Europäischen Parlaments und des Rates durch die Festlegung von Leistungsklassen in Bezug auf das wesentliche Merkmal Feuerbeständigkeit (ABl. L, 2026"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602712",
+     "title": "OJ:L_202602712: Commission Implementing Regulation (EU) 2026/2712 of 11 December 2026 amending Implementing Regulation (EU) 2025/1203 as regards an administrative change to the Union authorisation for the biocidal product family REPELLENT AGAINST FLEAS, TICKS, AND MOSQUITOES [Mon, 14 Dec 2026 00:00:"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602713",
+     "title": "OJ:L_202602713: Commission Implementing Regulation (EU) 2026/2713 of 11 December 2026 reimposing a definitive anti-dumping duty on imports of certain polyvinyl alcohols originating in the People’s Republic of China following the judgment of the Court of Justice of the European Union of 3 September 2"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202691059",
+     "title": "OJ:L_202691059: Rectificatif au règlement (UE) 2026/2280 du Parlement européen et du Conseil du 7 octobre 2026 établissant un système commun en matière de retour des ressortissants de pays tiers en séjour irrégulier dans l’Union, et abrogeant la directive 2008/115/CE du Parlement européen et du Cons"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602714",
+     "title": "OJ:L_202602714: Commission Implementing Regulation (EU) 2026/2714 of 11 December 2026 amending Implementing Regulation (EU) 2024/251 as regards the addition of strain accession numbers for the preparations of Lactiplantibacillus plantarum CNCM I-3235, Pediococcus acidilactici CNCM I-3237, Pediococcu"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602548",
+     "title": "OJ:L_202602548: Agreement establishing an association between the European Union and its Member States, of the one part, and the Principality of Andorra and the Republic of San Marino, each as a separate party, of the other part [Mon, 14 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202691045",
+     "title": "OJ:L_202691045: Rectificatif au règlement d’exécution (UE) 2026/2061 de la Commission du 17 septembre 2026 concernant l’autorisation d’une préparation de narasine et de diclazuril (Interban) en tant qu’additif pour l’alimentation des poulets d’engraissement et des poulettes élevées pour la ponte (ti"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202691052",
+     "title": "OJ:L_202691052 [Mon, 14 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602709",
+     "title": "OJ:L_202602709: Commission Implementing Regulation (EU) 2026/2709 of 11 December 2026 approving the active substance Trichoderma harzianum T78 as a low-risk active substance in accordance with Regulation (EC) No 1107/2009 of the European Parliament and of the Council, and amending Commission Impleme"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602789",
+     "title": "OJ:L_202602789: Commission Implementing Decision (EU) 2026/2789 of 11 December 2026 approving derogations from Regulation (EU) 2026/467 of the European Parliament and of the Council, as regards the eligibility conditions of defence products for financial assistance to Ukraine [Mon, 14 Dec 2026 00:00"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602766",
+     "title": "OJ:L_202602766: Commission Implementing Regulation (EU) 2026/2766 of 10 December 2026 amending Implementing Regulation (EU) 2025/1706 as regards the utility factors for off-vehicle charging hybrid electric vehicles [Mon, 14 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202691060",
+     "title": "OJ:L_202691060 [Mon, 14 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602718",
+     "title": "OJ:L_202602718: Commission Implementing Regulation (EU) 2026/2718 of 11 December 2026 amending Implementing Regulation (EU) 2022/1282 as regards administrative changes to the Union authorisation of the biocidal product family Knieler &amp;amp; Team Propanol Family [Mon, 14 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602670",
+     "title": "OJ:L_202602670: Council Decision (EU) 2026/2670 of 16 July 2026 on the signing, on behalf of the Union, and provisional application of the Agreement establishing an association between the European Union and its Member States, of the one part, and the Principality of Andorra and the Republic of San "
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202691050",
+     "title": "OJ:L_202691050 [Mon, 14 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202691044",
+     "title": "OJ:L_202691044 [Mon, 14 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602791",
+     "title": "OJ:L_202602791: Commission Implementing Regulation (EU) 2026/2791 of 10 December 2026 amending Regulation (EC) No 474/2006 as regards the list of air carriers banned from operating or subject to operational restrictions within the Union [Mon, 14 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602716",
+     "title": "OJ:L_202602716: Commission Implementing Decision (EU) 2026/2716 of 11 December 2026 amending Implementing Decision (EU) 2023/740 as regards harmonised standards for mechanical and physical properties, flammability, chemical toys (sets) other than experimental sets, finger paints, activity toys for d"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202691051",
+     "title": "OJ:L_202691051: Berichtigung der Durchführungsverordnung (EU) 2020/469 der Kommission vom 14. Februar 2020 zur Änderung der Verordnung (EU) Nr. 923/2012, der Verordnung (EU) Nr. 139/2014 und der Verordnung (EU) 2017/373 in Bezug auf Anforderungen an Flugverkehrsmanagementanbieter und Anbieter von Fl"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2729",
+     "title": "CELEX:32026D2729: Council Implementing Decision (CFSP) 2026/2729 of 10 December 2026 implementing Decision 2010/788/CFSP concerning restrictive measures in view of the situation in the Democratic Republic of the Congo [Fri, 11 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2731",
+     "title": "CELEX:32026D2731: Council Decision (CFSP) 2026/2731 of 10 December 2026 amending Decision 2010/788/CFSP concerning restrictive measures in view of the situation in the Democratic Republic of the Congo [Fri, 11 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2730",
+     "title": "CELEX:32026R2730: Council Implementing Regulation (EU) 2026/2730 of 10 December 2026 implementing Regulation (EC) No 1183/2005 concerning restrictive measures in view of the situation in the Democratic Republic of the Congo [Fri, 11 Dec 2026 00:00:00 +0100]"
+    }
+   ],
+   "new_text": []
+  },
+  {
+   "source_id": "gov-safety",
+   "source": "GOV.UK - newest pages matching product safety",
+   "area": "UK",
+   "page": "https://www.gov.uk/search/all.atom?keywords=%22product+safety%22&order=updated-newest",
+   "new_links": [
+    {
+     "url": "https://www.gov.uk/government/publications/incorporation-and-names",
+     "title": "Incorporation and names [2026-12-13T00:01:04+00:00]"
+    }
+   ],
+   "new_text": []
+  },
+  {
+   "source_id": "leg-uksi",
+   "source": "legislation.gov.uk - new UK statutory instruments",
+   "area": "UK",
+   "page": "https://www.legislation.gov.uk/new/uksi/data.feed",
+   "new_links": [
+    {
+     "url": "http://www.legislation.gov.uk/uksi/2026/1304/contents/made",
+     "title": "The Media Act 2024 (Commencement No. 5) Regulations 2026 [2026-12-14T03:05:41Z]"
+    }
+   ],
+   "new_text": []
+  }
+ ]
+}
