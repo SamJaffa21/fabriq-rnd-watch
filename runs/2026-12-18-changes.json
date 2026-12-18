@@ -1,0 +1,590 @@
+{
+ "date": "2026-12-18",
+ "baseline": false,
+ "sources": [
+  {
+   "id": "jrc-groups",
+   "name": "JRC Product Bureau - product groups (new ESPR groups appear here)",
+   "url": "https://susproc.jrc.ec.europa.eu/product-bureau/product-groups",
+   "status": "read",
+   "links": 89,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "jrc-textiles-home",
+   "name": "JRC textiles preparatory study - home",
+   "url": "https://susproc.jrc.ec.europa.eu/product-bureau/product-groups/467/home",
+   "status": "read",
+   "links": 49,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "jrc-textiles-docs",
+   "name": "JRC textiles preparatory study - documents",
+   "url": "https://susproc.jrc.ec.europa.eu/product-bureau/product-groups/467/documents",
+   "status": "read",
+   "links": 108,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "jrc-textiles-plan",
+   "name": "JRC textiles preparatory study - project plan",
+   "url": "https://susproc.jrc.ec.europa.eu/product-bureau/product-groups/467/project-plan",
+   "status": "read",
+   "links": 49,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "ec-textiles",
+   "name": "Commission - textiles strategy page",
+   "url": "https://environment.ec.europa.eu/strategy/textiles-strategy_en",
+   "status": "read",
+   "links": 95,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "ec-env-news",
+   "name": "Commission - environment news",
+   "url": "https://environment.ec.europa.eu/news_en",
+   "status": "read",
+   "links": 65,
+   "new_links": 1,
+   "new_lines": 6
+  },
+  {
+   "id": "hys-textile",
+   "name": "Have Your Say - initiatives matching textile (stage changes included)",
+   "url": "https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?text=textile&language=EN&page=0&size=100",
+   "status": "read",
+   "links": 10,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "hys-ecodesign",
+   "name": "Have Your Say - initiatives matching ecodesign (stage changes included)",
+   "url": "https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?text=ecodesign&language=EN&page=0&size=100",
+   "status": "read",
+   "links": 84,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "hys-reach",
+   "name": "Have Your Say - initiatives matching REACH (restrictions, Annex XVII)",
+   "url": "https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?text=REACH&language=EN&page=0&size=100",
+   "status": "read",
+   "links": 58,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "hys-claims",
+   "name": "Have Your Say - initiatives matching green claims",
+   "url": "https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?text=claims&language=EN&page=0&size=100",
+   "status": "read",
+   "links": 16,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "oj-l",
+   "name": "EUR-Lex - Official Journal L series, newest acts (all topics; triage filters)",
+   "url": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=222",
+   "status": "read",
+   "links": 100,
+   "new_links": 57,
+   "new_lines": 0
+  },
+  {
+   "id": "hse-reach",
+   "name": "HSE - UK REACH hub page (text changes)",
+   "url": "https://www.hse.gov.uk/reach/",
+   "status": "read",
+   "links": 50,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "cen-news",
+   "name": "CEN-CENELEC - news",
+   "url": "https://www.cencenelec.eu/news-events/news/",
+   "status": "read",
+   "links": 59,
+   "new_links": 2,
+   "new_lines": 4
+  },
+  {
+   "id": "gov-textiles",
+   "name": "GOV.UK - newest pages matching textiles",
+   "url": "https://www.gov.uk/search/all.atom?keywords=textiles&order=updated-newest",
+   "status": "read",
+   "links": 10,
+   "new_links": 2,
+   "new_lines": 0
+  },
+  {
+   "id": "gov-epr",
+   "name": "GOV.UK - newest pages matching extended producer responsibility",
+   "url": "https://www.gov.uk/search/all.atom?keywords=%22extended+producer+responsibility%22&order=updated-newest",
+   "status": "read",
+   "links": 10,
+   "new_links": 1,
+   "new_lines": 0
+  },
+  {
+   "id": "gov-ukreach",
+   "name": "GOV.UK - newest pages matching UK REACH",
+   "url": "https://www.gov.uk/search/all.atom?keywords=%22UK+REACH%22&order=updated-newest",
+   "status": "read",
+   "links": 10,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "gov-safety",
+   "name": "GOV.UK - newest pages matching product safety",
+   "url": "https://www.gov.uk/search/all.atom?keywords=%22product+safety%22&order=updated-newest",
+   "status": "read",
+   "links": 10,
+   "new_links": 9,
+   "new_lines": 0
+  },
+  {
+   "id": "gov-claims",
+   "name": "GOV.UK - newest pages matching green claims",
+   "url": "https://www.gov.uk/search/all.atom?keywords=%22green+claims%22&order=updated-newest",
+   "status": "read",
+   "links": 10,
+   "new_links": 0,
+   "new_lines": 0
+  },
+  {
+   "id": "leg-uksi",
+   "name": "legislation.gov.uk - new UK statutory instruments",
+   "url": "https://www.legislation.gov.uk/new/uksi/data.feed",
+   "status": "read",
+   "links": 20,
+   "new_links": 12,
+   "new_lines": 0
+  }
+ ],
+ "changes": [
+  {
+   "source_id": "ec-env-news",
+   "source": "Commission - environment news",
+   "area": "EU law and drafts",
+   "page": "https://environment.ec.europa.eu/news_en",
+   "new_links": [
+    {
+     "url": "https://environment.ec.europa.eu/news/commission-adopts-guidance-help-monitor-soil-health-2026-12-17_en",
+     "title": "Commission adopts guidance to help monitor soil health"
+    }
+   ],
+   "new_text": [
+    "Close this message",
+    "Error message",
+    "The Media resource was not found.",
+    "17 December 2026",
+    "Commission adopts guidance to help monitor soil health",
+    "It aims to ensure soil health data are comparable across the EU while allowing Member States to account for their specific circumstances."
+   ]
+  },
+  {
+   "source_id": "oj-l",
+   "source": "EUR-Lex - Official Journal L series, newest acts (all topics; triage filters)",
+   "area": "EU law and drafts",
+   "page": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=222",
+   "new_links": [
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602809",
+     "title": "OJ:L_202602809: Commission Implementing Regulation (EU) 2026/2809 of 17 December 2026 amending Implementing Regulation (EU) 2025/1330 imposing a definitive anti-dumping duty and definitively collecting the provisional duty imposed on imports of lysine originating in the People’s Republic of China [F"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602812",
+     "title": "OJ:L_202602812: Commission Delegated Regulation (EU) 2026/2812 of 8 October 2026 amending Regulation (EU) 2019/1241 of the European Parliament and of the Council as regards technical measures for the conservation of fishery resources of the Celtic Sea, West of Scotland, Irish Sea and the Channel [Fr"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602803",
+     "title": "OJ:L_202602803: Commission Implementing Decision (EU) 2026/2803 of 14 December 2026 amending Implementing Decision (EU) 2026/582 concerning certain emergency measures relating to foot and mouth disease in Cyprus (notified under document C(2026) 9463) [Fri, 18 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202691074",
+     "title": "OJ:L_202691074 [Fri, 18 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202691076",
+     "title": "OJ:L_202691076: Berichtigung der UN-Regelung Nr. 39 — Einheitliche Bedingungen für die Genehmigung der Fahrzeuge hinsichtlich der Geschwindigkeitsmess- und Kilometerzähleinrichtung einschließlich ihres Einbaus [2025/1902] (ABl. L, 2025/1902, 26.9.2025) [Fri, 18 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602794",
+     "title": "OJ:L_202602794: Council Implementing Decision (EU) 2026/2794 of 10 November 2026 amending Implementing Decision (EU) 2021/512 as regards an extension of the authorisation for the United Kingdom to apply, in respect of Northern Ireland, a special measure derogating from Articles 16 and 168 of Directi"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602823",
+     "title": "OJ:L_202602823: Commission Implementing Regulation (EU) 2026/2823 of 15 December 2026 prohibiting fishing operations for Greenland halibut in Norwegian waters of 1 and 2 for fishing vessels flying the flag of a Member State of the European Union, as well as fishing for such stock without a vessel in"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202691067",
+     "title": "OJ:L_202691067 [Fri, 18 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602786",
+     "title": "OJ:L_202602786: Decision No 1/2026 of the Community/Switzerland Inland Transport Committee of 9 December 2026 amending Annexes 1 and 4 to the Agreement between the European Community and the Swiss Confederation on the Carriage of Goods and Passengers by Rail and Road [2026/2786] [Fri, 18 Dec 2026 00"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602805",
+     "title": "OJ:L_202602805: Commission Implementing Decision (EU) 2026/2805 of 16 December 2026 laying down rules for the application of Directive (EU) 2024/2881 of the European Parliament and of the Council as regards the reciprocal exchange of information and reporting on ambient air quality [Fri, 18 Dec 2026"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602820",
+     "title": "OJ:L_202602820: Commission Implementing Regulation (EU) 2026/2820 of 16 December 2026 amending Implementing Regulation (EU) 2019/2072 as regards measures to prevent the entry into the Union territory, and the spread within it, of Resseliella citrifrugis, Chrysobothris femorata, Chrysobothris mali, C"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202691064",
+     "title": "OJ:L_202691064: Corrigendum to Commission Implementing Decision (EU) 2026/803 of 10 April 2026 amending Implementing Decision (EU) 2023/2584 as regards an update of the referenced standards and the addition of new referenced standards (OJ L, 2026/803, 13.4.2026) [Fri, 18 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602719",
+     "title": "OJ:L_202602719: Commission Implementing Regulation (EU) 2026/2719 of 16 December 2026 laying down rules for the application of Regulation (EU) 2026/1395 of the European Parliament and of the Council as regards the suspension for the years 2027-2029 of certain tariff preferences granted to certain GS"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202691070",
+     "title": "OJ:L_202691070 [Fri, 18 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602752",
+     "title": "OJ:L_202602752: Commission Implementing Decision (EU) 2026/2752 of 16 December 2026 laying down rules for the application of Directive (EU) 2016/2284 of the European Parliament and of the Council as regards the common format for national air pollution control programmes and repealing Comesmission Im"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602742",
+     "title": "OJ:L_202602742: Commission Implementing Decision (EU) 2026/2742 of 14 December 2026 on the authorisation to place certain medical devices manufactured by Andocor NV on the Union market in accordance with Regulation (EU) 2017/745 of the European Parliament and of the Council [Fri, 18 Dec 2026 00:00:0"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202691075",
+     "title": "OJ:L_202691075 [Fri, 18 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602825",
+     "title": "OJ:L_202602825: Regulation (EU) 2026/2825 of the European Parliament and of the Council of 16 December 2026 amending Regulation (EU) 2024/1787 on the reduction of methane emissions in the energy sector as regards the postponement of certain obligations (Text with EEA relevance) [Fri, 18 Dec 2026 00:"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2759",
+     "title": "CELEX:32026R2759: Commission Implementing Regulation (EU) 2026/2759 of 16 December 2026 amending Implementing Regulation (EU) 2026/155 as regards the name of the holder of the authorisation for Saccharomyces cerevisiae NCYC R404 as a feed additive [Thu, 17 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2829",
+     "title": "CELEX:32026R2829: Council Implementing Regulation (EU) 2026/2829 of 17 December 2026 implementing Regulation (EU) No 269/2014 concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine [Thu, 17 Dec 2026 00:00:00"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2854",
+     "title": "CELEX:32026D2854: European Council Decision (EU) 2026/2854 of 16 December 2026 appointing a member of the Executive Board of the European Central Bank [Thu, 17 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2843",
+     "title": "CELEX:32026R2843: Council Implementing Regulation (EU) 2026/2843 of 17 December 2026 implementing Article 8a(1) of Regulation (EC) No 765/2006 concerning restrictive measures in view of the situation in Belarus and the involvement of Belarus in the Russian aggression against Ukraine [Thu, 17 Dec 202"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2758",
+     "title": "CELEX:32026R2758: Commission Implementing Regulation (EU) 2026/2758 of 16 December 2026 amending Regulation (EU) No 965/2012 as regards operations control personnel and extended diversion time operations [Thu, 17 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2782",
+     "title": "CELEX:32026R2782: Commission Implementing Regulation (EU) 2026/2782 of 16 December 2026 concerning the renewal of the authorisation of copper bislysinate and a preparation of copper bislysinate as feed additives for all animal species and repealing Implementing Regulation (EU) No 1230/2014 [Thu, 17 "
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2795",
+     "title": "CELEX:32026R2795: Commission Implementing Regulation (EU) 2026/2795 of 16 December 2026 renewing the approval of the active substance amidosulfuron in accordance with Regulation (EC) No 1107/2009 of the European Parliament and of the Council, and amending Commission Implementing Regulation (EU) No 5"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2802",
+     "title": "CELEX:32026R2802: Commission Delegated Regulation (EU) 2026/2802 of 16 December 2026 amending Delegated Regulation (EU) 2026/744 on a temporary exceptional crisis distillation measure to address the market disturbance in the wine sector in France in the marketing year 2025/2026, as regards the deadl"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:E2026C0146",
+     "title": "CELEX:E2026C0146: EFTA Surveillance Authority Delegated Decision NO 146/26/COL of 12 November 2026 concerning emergency measures in Norway in relation to outbreaks of highly pathogenic avian influenza pursuant to Article 259(1) of Regulation (EU) 2016/429 and Articles 21, 39 and 55 of Delegated Regu"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2761",
+     "title": "CELEX:32026R2761: Commission Regulation (EU) 2026/2761 of 16 December 2026 amending Annex III to Regulation (EC) No 1925/2006 of the European Parliament and of the Council as regards certain botanical species containing hydroxyanthracene derivatives [Thu, 17 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2787",
+     "title": "CELEX:32026R2787: Commission Implementing Regulation (EU) 2026/2787 of 16 December 2026 concerning the renewal of the authorisation of a preparation of Lactiplantibacillus plantarum ATCC PTA-6139 and a preparation of Lacticaseibacillus paracasei ATCC PTA-6135 as feed additives for all animal species"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2755",
+     "title": "CELEX:32026R2755: Commission Implementing Regulation (EU) 2026/2755 of 16 December 2026 amending Implementing Regulation (EU) 2015/2378 as regards the list of statistical data to be provided by Member States for the purposes of evaluating Council Directive 2011/16/EU [Thu, 17 Dec 2026 00:00:00 +0100"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2811",
+     "title": "CELEX:32026D2811: Council Decision (EU) 2026/2811 of 11 December 2026 on the position to be taken on behalf of the European Union within Partnership Committee established by the Comprehensive and Enhanced Partnership Agreement between the European Union and the European Atomic Energy Community and t"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R0100R(02)",
+     "title": "CELEX:32026R0100R(02): Berichtigung der Durchführungsverordnung (EU) 2026/100 der Kommission vom 15. Januar 2026 zur Änderung der Verordnungen (EU) Nr. 748/2012 und (EU) Nr. 1321/2014 in Bezug auf das Verfahren zur Prüfung der Lufttüchtigkeit, das Lufttüchtigkeitszeugnis und die Meldung von Ereignis"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2844",
+     "title": "CELEX:32026D2844: Council Implementing Decision (CFSP) 2026/2844 of 17 December 2026 implementing Decision 2012/642/CFSP concerning restrictive measures in view of the situation in Belarus and the involvement of Belarus in the Russian aggression against Ukraine [Thu, 17 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2756",
+     "title": "CELEX:32026R2756: Commission Implementing Regulation (EU) 2026/2756 of 16 December 2026 imposing a definitive anti-dumping duty on imports of certain hot rolled stainless steel sheets and coils originating in Indonesia, the People’s Republic of China and Taiwan as extended to imports of certain hot "
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R0249R(02)",
+     "title": "CELEX:32026R0249R(02) [Thu, 17 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R1560R(02)",
+     "title": "CELEX:32026R1560R(02) [Thu, 17 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2781",
+     "title": "CELEX:32026R2781: Commission Implementing Regulation (EU) 2026/2781 of 16 December 2026 amending Implementing Regulation (EU) No 540/2011 as regards the extension of the approval periods of the active substances azadirachtin, bupirimate, dithianon, fluoxastrobin, fosthiazate, hexythiazox, isoxaben, "
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2751",
+     "title": "CELEX:32026R2751: Commission Implementing Regulation (EU) 2026/2751 of 16 December 2026 laying down rules for the application of Regulation (EU) 2019/1242 of the European Parliament and of the Council as regards setting the reference CO2 emissions for reporting period of the year 2021 and their adju"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2764",
+     "title": "CELEX:32026R2764: Commission Implementing Regulation (EU) 2026/2764 of 16 December 2026 amending Implementing Regulation (EU) 2021/1411 as regards the terms of the authorisation of a preparation of Clostridium butyricum FERM BP-2789 as a feed additive for chickens for fattening, chickens reared for "
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2842",
+     "title": "CELEX:32026D2842: Council Decision (CFSP) 2026/2842 of 17 December 2026 amending Decision 2012/642/CFSP concerning restrictive measures in view of the situation in Belarus and the involvement of Belarus in the Russian aggression against Ukraine [Thu, 17 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2827",
+     "title": "CELEX:32026D2827: Council Decision (CFSP) 2026/2827 of 17 December 2026 amending Decision 2014/145/CFSP concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine [Thu, 17 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2845",
+     "title": "CELEX:32026R2845: Council Regulation (EU) 2026/2845 of 17 December 2026 amending Regulation (EC) No 765/2006 concerning restrictive measures in view of the situation in Belarus and the involvement of Belarus in the Russian aggression against Ukraine [Thu, 17 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2828",
+     "title": "CELEX:32026R2828: Council Regulation (EU) 2026/2828 of 17 December 2026 amending Regulation (EU) No 269/2014 concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine [Thu, 17 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2753",
+     "title": "CELEX:32026R2753: Commission Implementing Regulation (EU) 2026/2753 of 16 December 2026 concerning the renewal of the authorisation of a preparation of red carotenoid-rich Paracoccus carotinifaciens as a feed additive for salmons and trouts and repealing Implementing Regulation (EC) No 721/2008 [Thu"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2757",
+     "title": "CELEX:32026R2757: Commission Implementing Regulation (EU) 2026/2757 of 16 December 2026 concerning the authorisation of L-histidine monohydrochloride monohydrate produced with Escherichia coli CCTCC M 20241089 as a feed additive for all animal species [Thu, 17 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2846",
+     "title": "CELEX:32026R2846: Council Regulation (EU) 2026/2846 of 17 December 2026 amending Regulation (EU) No 833/2014 concerning restrictive measures in view of Russia’s actions destabilising the situation in Ukraine [Thu, 17 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2754",
+     "title": "CELEX:32026R2754: Commission Regulation (EU) 2026/2754 of 16 December 2026 amending Regulation (EC) No 1907/2006 of the European Parliament and of the Council as regards carcinogens, germ cell mutagens or reproductive toxicants subject to restrictions [Thu, 17 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2855",
+     "title": "CELEX:32026D2855: European Council Decision (EU) 2026/2855 of 16 December 2026 appointing a member of the Executive Board of the European Central Bank [Thu, 17 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2750",
+     "title": "CELEX:32026R2750: Commission Implementing Regulation (EU) 2026/2750 of 16 December 2026 imposing a definitive anti-dumping duty and definitively collecting the provisional duty imposed on imports of certain wires of silico-manganese steel originating in the People’s Republic of China [Thu, 17 Dec 20"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2793",
+     "title": "CELEX:32026R2793: Commission Implementing Regulation (EU) 2026/2793 of 16 December 2026 making imports of sustainable aviation fuel originating in the People’s Republic of China and Singapore subject to registration with a view to allowing the levy of anti-dumping duties on the imports subject to re"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2749",
+     "title": "CELEX:32026R2749: Commission Implementing Regulation (EU) 2026/2749 of 16 December 2026 authorising the placing on the market of L-alpha-glycerylphosphorylcholine (L-alpha-GPC) from soya phospholipids (lecithin) as a novel food and amending Implementing Regulation (EU) 2017/2470 [Thu, 17 Dec 2026 00"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2778",
+     "title": "CELEX:32026R2778: Commission Implementing Regulation (EU) 2026/2778 of 16 December 2026 amending Implementing Regulation (EU) 2023/364 as regards administrative and minor changes to the Union authorisation of the biocidal product family IPA Family 1 [Thu, 17 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2770",
+     "title": "CELEX:32026D2770: Commission Implementing Decision (EU) 2026/2770 of 16 December 2026 amending Implementing Decision (EU) 2022/2191 as regards harmonised standards for multipoint equipment and antennas, short range devices, ground-based equipment for air navigation, navigation radars and digital enh"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2762",
+     "title": "CELEX:32026R2762: Commission Implementing Regulation (EU) 2026/2762 of 16 December 2026 prohibiting the introduction into the Union of specimens of certain species of wild fauna and flora in accordance with Council Regulation (EC) No 338/97 and repealing Commission Implementing Regulation (EU) 2025/"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2848",
+     "title": "CELEX:32026D2848: Council Decision (CFSP) 2026/2848 of 17 December 2026 concerning restrictive measures in view of Russia’s actions destabilising the situation in Ukraine [Thu, 17 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2853",
+     "title": "CELEX:32026D2853: European Council Decision (EU) 2026/2853 of 16 December 2026 appointing the President of the European Central Bank [Thu, 17 Dec 2026 00:00:00 +0100]"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2847",
+     "title": "CELEX:32026D2847: Council Decision (CFSP) 2026/2847 of 17 December 2026 amending Decision 2014/512/CFSP concerning restrictive measures in view of Russia’s actions destabilising the situation in Ukraine [Thu, 17 Dec 2026 00:00:00 +0100]"
+    }
+   ],
+   "new_text": []
+  },
+  {
+   "source_id": "cen-news",
+   "source": "CEN-CENELEC - news",
+   "area": "Standards",
+   "page": "https://www.cencenelec.eu/news-events/news/",
+   "new_links": [
+    {
+     "url": "https://www.cencenelec.eu/news-events/news/2026/workshop/20261217_watercredit/",
+     "title": "READ MORE"
+    },
+    {
+     "url": "https://www.cencenelec.eu/news-events/news/2026/brief-news/2026-12-17-eu-india-fta/",
+     "title": "READ MORE"
+    }
+   ],
+   "new_text": [
+    "Launch of the CEN Workshop 'Water Credits: quantification, verification and validation – requirements and guidelines'",
+    "A new CEN Workshop is being established to build upon the work of the LIFE SVOLTA BLU project (Grant Agreement No. 101157983), coordinated by VIACQUA S.p.A.",
+    "Standards Build Bridges: Celebrating the EU–India FTA and a Shared Future",
+    "From renewed dialogue to a historic milestone: a journey of commitment, partnership and shared ambition, built on trade, technology, trust and standards."
+   ]
+  },
+  {
+   "source_id": "gov-textiles",
+   "source": "GOV.UK - newest pages matching textiles",
+   "area": "UK",
+   "page": "https://www.gov.uk/search/all.atom?keywords=textiles&order=updated-newest",
+   "new_links": [
+    {
+     "url": "https://www.gov.uk/government/publications/school-uniform",
+     "title": "School uniforms: guidance for schools [2026-12-17T15:41:28+00:00]"
+    },
+    {
+     "url": "https://www.gov.uk/government/publications/syria-country-policy-and-information-notes",
+     "title": "Syria: country policy and information notes [2026-12-17T12:00:54+00:00]"
+    }
+   ],
+   "new_text": []
+  },
+  {
+   "source_id": "gov-epr",
+   "source": "GOV.UK - newest pages matching extended producer responsibility",
+   "area": "UK",
+   "page": "https://www.gov.uk/search/all.atom?keywords=%22extended+producer+responsibility%22&order=updated-newest",
+   "new_links": [
+    {
+     "url": "https://www.gov.uk/government/consultations/reforming-the-packing-waste-recycling-note-prn-system",
+     "title": "Reforming the packaging waste recycling note (PRN) system [2026-12-17T15:12:17+00:00]"
+    }
+   ],
+   "new_text": []
+  },
+  {
+   "source_id": "gov-safety",
+   "source": "GOV.UK - newest pages matching product safety",
+   "area": "UK",
+   "page": "https://www.gov.uk/search/all.atom?keywords=%22product+safety%22&order=updated-newest",
+   "new_links": [
+    {
+     "url": "https://www.gov.uk/government/publications/government-chemist-review-2025",
+     "title": "Government Chemist Review 2025 [2026-12-17T16:02:19+00:00]"
+    },
+    {
+     "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-mairide-electric-bicycle-q7-2612-0101",
+     "title": "Product Safety Report: MaiRide Electric Bicycle Q7 (2612-0101) [2026-12-17T15:15:51+00:00]"
+    },
+    {
+     "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-fitwalk-treadmill-2612-0115",
+     "title": "Product Safety Report: Fitwalk Treadmill (2612-0115) [2026-12-17T15:12:33+00:00]"
+    },
+    {
+     "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-yuchao-toy-soft-gun-2611-0207",
+     "title": "Product Recall: Yuchao Toy Soft Gun (2611-0207) [2026-12-17T15:08:41+00:00]"
+    },
+    {
+     "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-crazy-monsters-pu-squishy-toys-2608-0241",
+     "title": "Product Safety Report: Crazy Monsters PU Squishy Toys (2608-0241) [2026-12-17T15:05:28+00:00]"
+    },
+    {
+     "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-tesco-f-and-f-home-gingerbread-house-2612-0118",
+     "title": "Product Recall: Tesco F&F Home Gingerbread House (2612-0118) [2026-12-17T15:03:31+00:00]"
+    },
+    {
+     "url": "https://www.gov.uk/guidance/summary-of-the-uk-mexico-trade-continuity-agreement",
+     "title": "Trade with Mexico [2026-12-17T14:20:20+00:00]"
+    },
+    {
+     "url": "https://www.gov.uk/guidance/national-regulation-enforcement-services",
+     "title": "National regulation: enforcement services [2026-12-17T14:09:14+00:00]"
+    },
+    {
+     "url": "https://www.gov.uk/government/publications/ban-on-the-sale-of-high-caffeine-energy-drinks-to-children-under-16-draft-implementation-guidance",
+     "title": "Ban on the sale of high-caffeine energy drinks to children under 16: draft implementation guidance [2026-12-17T10:21:29+00:00]"
+    }
+   ],
+   "new_text": []
+  },
+  {
+   "source_id": "leg-uksi",
+   "source": "legislation.gov.uk - new UK statutory instruments",
+   "area": "UK",
+   "page": "https://www.legislation.gov.uk/new/uksi/data.feed",
+   "new_links": [
+    {
+     "url": "http://www.legislation.gov.uk/uksi/2026/1362/contents/made",
+     "title": "The Air Navigation (Restriction of Flying) (Prohibited Places) Regulations 2026 [2026-12-18T03:04:19Z]"
+    },
+    {
+     "url": "http://www.legislation.gov.uk/uksi/2026/1373/contents/made",
+     "title": "The Digital Markets, Competition and Consumers Act 2024 (Alternative Dispute Resolution) (Conferral of Functions) (Information) and (Fees) (Amendment) Regulations 2026 [2026-12-18T03:08:34Z]"
+    },
+    {
+     "url": "http://www.legislation.gov.uk/uksi/2026/1364/contents/made",
+     "title": "The Sentencing Act 2020 (Prison Sanctions) Regulations 2026 [2026-12-18T03:08:29Z]"
+    },
+    {
+     "url": "http://www.legislation.gov.uk/uksi/2026/1361/contents/made",
+     "title": "The Education (Information About Individual Pupils) (England) (Amendment) (No. 2) Regulations 2026 [2026-12-17T17:13:01Z]"
+    },
+    {
+     "url": "http://www.legislation.gov.uk/uksi/2026/1368/contents/made",
+     "title": "The Medicines (Pharmacies) (Responsible Pharmacist) Rules Order of Council 2026 [2026-12-17T17:13:00Z]"
+    },
+    {
+     "url": "http://www.legislation.gov.uk/uksi/2026/1372/contents/made",
+     "title": "The Securitisation (Amendment and Miscellaneous Provisions) Regulations 2026 [2026-12-17T16:52:42Z]"
+    },
+    {
+     "url": "http://www.legislation.gov.uk/uksi/2026/1371/contents/made",
+     "title": "The North-East Atlantic Fisheries Commission (Immunities and Privileges) Order 2026 [2026-12-17T16:22:28Z]"
+    },
+    {
+     "url": "http://www.legislation.gov.uk/uksi/2026/1370/contents/made",
+     "title": "The North Atlantic Salmon Conservation Organization (Immunities and Privileges) Order 2026 [2026-12-17T16:17:24Z]"
+    },
+    {
+     "url": "http://www.legislation.gov.uk/uksi/2026/1369/contents/made",
+     "title": "The Misuse of Drugs Act 1971 (Amendment) Order 2026 [2026-12-17T14:35:36Z]"
+    },
+    {
+     "url": "http://www.legislation.gov.uk/uksi/2026/1367/contents/made",
+     "title": "The Housing (Tenancy Deposit Schemes) Order 2026 [2026-12-17T10:18:07Z]"
+    },
+    {
+     "url": "http://www.legislation.gov.uk/uksi/2026/1365/contents/made",
+     "title": "The Digital Markets, Competition and Consumers Act 2024 (Commencement No. 4) Regulations 2026 [2026-12-17T09:20:56Z]"
+    },
+    {
+     "url": "http://www.legislation.gov.uk/uksi/2026/1227/pdfs/uksics_20261227_en_001.pdf",
+     "title": "Correction Slip [2026-12-17T15:04:32Z]"
+    }
+   ],
+   "new_text": []
+  }
+ ]
+}
